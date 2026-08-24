@@ -23,6 +23,13 @@
   "category": [
     "lights"
   ],
+  "tags": {
+    "en": [
+      "fuallen",
+      "aled light",
+      "liwqolx"
+    ]
+  },
   "permissions": [
     "homey:wireless:ble"
   ],
